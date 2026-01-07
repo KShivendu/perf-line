@@ -23,6 +23,8 @@ Total: 170 samples (42.50 ms)
    22 │      6.75 ms ( 3.62%) │ }
 ```
 
+<img src="./docs/demo.png"/>
+
 ## Install
 
 ```bash
