@@ -26,6 +26,15 @@ struct Cli {
     /// Sampling frequency in Hz (default: 4000, typical perf default)
     #[arg(long, default_value = "4000")]
     freq: u64,
+
+    /// Filter to specific files (substring match on path)
+    /// Can be specified multiple times: --filter main.rs --filter lib.rs
+    #[arg(long, short = 'F')]
+    filter: Vec<String>,
+
+    /// List files with profiling data (don't show source)
+    #[arg(long, short = 'l')]
+    list: bool,
 }
 
 #[derive(Clone, ValueEnum, PartialEq)]
@@ -53,6 +62,16 @@ fn main() -> io::Result<()> {
         return Ok(());
     }
 
+    // Apply file filters if specified
+    let annotations: Vec<FileAnnotation> = if cli.filter.is_empty() {
+        annotations
+    } else {
+        annotations
+            .into_iter()
+            .filter(|a| cli.filter.iter().any(|f| a.path.contains(f)))
+            .collect()
+    };
+
     let total_samples: u64 = annotations.iter().map(|a| a.total_samples).sum();
     eprintln!(
         "Found {} files with {} total samples",
@@ -60,12 +79,33 @@ fn main() -> io::Result<()> {
         total_samples
     );
 
+    // List mode: just show files with their sample counts
+    if cli.list {
+        output_list(&annotations);
+        return Ok(());
+    }
+
     match cli.format {
         OutputFormat::Terminal => output_terminal(&annotations),
         OutputFormat::Json => output_json(&annotations)?,
     }
 
     Ok(())
+}
+
+fn output_list(annotations: &[FileAnnotation]) {
+    println!("\n{:>8}  {:>10}  {}", "Samples", "Time", "File");
+    println!("{}", "-".repeat(60));
+    for file_ann in annotations {
+        if file_ann.total_samples > 0 {
+            println!(
+                "{:>8}  {:>10}  {}",
+                file_ann.total_samples,
+                format_time_ns(file_ann.total_time_ns),
+                file_ann.path
+            );
+        }
+    }
 }
 
 fn output_terminal(annotations: &[FileAnnotation]) {

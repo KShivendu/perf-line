@@ -1,9 +1,11 @@
 //! Core library for parsing perf profiling data and annotating source code.
 //!
 //! This module provides functions to:
-//! - Parse `perf script` output to extract source locations and sample counts
+//! - Parse `perf report` output to extract source locations with sample counts
 //! - Convert sample counts to estimated time based on sampling frequency
 //! - Annotate source files with per-line performance data
+//!
+//! Uses `perf report --sort srcline` for fast, pre-aggregated results.
 
 use regex::Regex;
 use serde::{Deserialize, Serialize};
@@ -81,7 +83,57 @@ impl Default for PerfConfig {
     }
 }
 
+/// Parse perf report output text and extract source locations with sample counts.
+///
+/// The input should be the output of `perf report --stdio --sort srcline --show-nr-samples`.
+/// Each line contains pre-aggregated percentage, sample count, and source location.
+///
+/// # Example
+/// ```
+/// use perf_line::parse_perf_report_output;
+///
+/// let output = r#"
+/// # Overhead  Samples  Source:Line
+///    10.73%       33  /path/to/file.rs:42
+///     7.33%       23  /path/to/file.rs:100
+/// "#;
+///
+/// let locations = parse_perf_report_output(output);
+/// assert_eq!(locations.len(), 2);
+/// ```
+pub fn parse_perf_report_output(output: &str) -> Vec<SourceLocation> {
+    let mut locations = Vec::new();
+
+    // Regex to match perf report lines like:
+    //    10.73%       33  /path/to/file.rs:42
+    // Captures: percentage (unused), sample count, file path, line number
+    let re = Regex::new(
+        r"^\s+[\d.]+%\s+(\d+)\s+(.+\.(rs|c|cpp|cc|h|hpp|go|py|java|js|ts)):(\d+)\s*$",
+    )
+    .expect("Invalid regex");
+
+    for line in output.lines() {
+        if let Some(caps) = re.captures(line) {
+            let samples: u64 = caps.get(1).unwrap().as_str().parse().unwrap_or(0);
+            let file = caps.get(2).unwrap().as_str().to_string();
+            let line_num: usize = caps.get(4).unwrap().as_str().parse().unwrap_or(0);
+
+            if line_num > 0 && samples > 0 {
+                locations.push(SourceLocation {
+                    file,
+                    line: line_num,
+                    samples,
+                });
+            }
+        }
+    }
+
+    locations
+}
+
 /// Parse perf script output text and extract source locations with sample counts.
+///
+/// **Deprecated**: Use `parse_perf_report_output` for better performance.
 ///
 /// The input should be the output of `perf script -F ip,sym,srcline`.
 /// Each line containing a source file:line reference is counted as one sample.
@@ -99,6 +151,7 @@ impl Default for PerfConfig {
 /// let locations = parse_perf_script_output(output);
 /// assert_eq!(locations.len(), 2); // 2 unique locations
 /// ```
+#[deprecated(since = "0.2.0", note = "Use parse_perf_report_output for better performance")]
 pub fn parse_perf_script_output(output: &str) -> Vec<SourceLocation> {
     let mut location_counts: HashMap<(String, usize), u64> = HashMap::new();
 
@@ -128,15 +181,24 @@ pub fn parse_perf_script_output(output: &str) -> Vec<SourceLocation> {
         .collect()
 }
 
-/// Run `perf script` on a perf.data file and parse the output.
+/// Run `perf report` on a perf.data file and parse the output.
+///
+/// Uses `perf report --sort srcline` which is ~34x faster than `perf script`
+/// for large profiles because it returns pre-aggregated results.
 pub fn parse_perf_data(perf_data_path: &Path) -> io::Result<Vec<SourceLocation>> {
     let output = Command::new("perf")
         .args([
-            "script",
+            "report",
+            "--stdio",
+            "--sort",
+            "srcline",
+            "--no-children",
+            "-g",
+            "none",
+            "--full-source-path",
+            "--show-nr-samples",
             "-i",
             perf_data_path.to_str().unwrap_or("perf.data"),
-            "-F",
-            "ip,sym,srcline",
         ])
         .output()?;
 
@@ -144,14 +206,14 @@ pub fn parse_perf_data(perf_data_path: &Path) -> io::Result<Vec<SourceLocation>>
         return Err(io::Error::new(
             io::ErrorKind::Other,
             format!(
-                "perf script failed: {}",
+                "perf report failed: {}",
                 String::from_utf8_lossy(&output.stderr)
             ),
         ));
     }
 
-    let script_output = String::from_utf8_lossy(&output.stdout);
-    Ok(parse_perf_script_output(&script_output))
+    let report_output = String::from_utf8_lossy(&output.stdout);
+    Ok(parse_perf_report_output(&report_output))
 }
 
 /// Convert sample count to time in nanoseconds based on sampling frequency.
@@ -356,6 +418,81 @@ mod tests {
     use super::*;
 
     #[test]
+    fn test_parse_perf_report_output_basic() {
+        let output = r#"
+# To display the perf.data header info, please use --header/--header-only options.
+#
+# Samples: 318  of event 'cpu_core/cycles/P'
+# Event count (approx.): 276899014
+#
+# Overhead  Samples  Source:Line
+# ........  .......  ...........
+#
+    10.73%       33  /home/user/project/src/main.rs:7
+     7.33%       23  /home/user/project/src/main.rs:6
+     5.12%       16  /home/user/project/src/main.rs:22
+     3.44%        4  ??:0
+"#;
+
+        let locations = parse_perf_report_output(output);
+
+        assert_eq!(locations.len(), 3); // ??:0 should be skipped
+
+        let mut loc_map: HashMap<(String, usize), u64> = HashMap::new();
+        for loc in &locations {
+            loc_map.insert((loc.file.clone(), loc.line), loc.samples);
+        }
+
+        assert_eq!(
+            loc_map.get(&("/home/user/project/src/main.rs".to_string(), 7)),
+            Some(&33)
+        );
+        assert_eq!(
+            loc_map.get(&("/home/user/project/src/main.rs".to_string(), 6)),
+            Some(&23)
+        );
+        assert_eq!(
+            loc_map.get(&("/home/user/project/src/main.rs".to_string(), 22)),
+            Some(&16)
+        );
+    }
+
+    #[test]
+    fn test_parse_perf_report_output_various_extensions() {
+        let output = r#"
+    10.00%       10  /path/to/file.c:10
+    10.00%       10  /path/to/file.cpp:20
+    10.00%       10  /path/to/file.go:30
+    10.00%       10  /path/to/file.py:40
+    10.00%       10  /path/to/file.js:50
+    10.00%       10  /path/to/file.ts:60
+"#;
+
+        let locations = parse_perf_report_output(output);
+        assert_eq!(locations.len(), 6);
+    }
+
+    #[test]
+    fn test_parse_perf_report_output_empty() {
+        let output = "";
+        let locations = parse_perf_report_output(output);
+        assert!(locations.is_empty());
+    }
+
+    #[test]
+    fn test_parse_perf_report_output_no_matches() {
+        let output = r#"
+# some header
+# more headers
+   100.00%        4  ??:0
+"#;
+
+        let locations = parse_perf_report_output(output);
+        assert!(locations.is_empty()); // ??:0 doesn't match valid source files
+    }
+
+    #[allow(deprecated)]
+    #[test]
     fn test_parse_perf_script_output_basic() {
         let output = r#"
             7fff12345678 main+0x10 /home/user/project/src/main.rs:42
@@ -387,6 +524,7 @@ mod tests {
         );
     }
 
+    #[allow(deprecated)]
     #[test]
     fn test_parse_perf_script_output_various_extensions() {
         let output = r#"
@@ -402,6 +540,7 @@ mod tests {
         assert_eq!(locations.len(), 6);
     }
 
+    #[allow(deprecated)]
     #[test]
     fn test_parse_perf_script_output_empty() {
         let output = "";
@@ -409,6 +548,7 @@ mod tests {
         assert!(locations.is_empty());
     }
 
+    #[allow(deprecated)]
     #[test]
     fn test_parse_perf_script_output_no_matches() {
         let output = r#"

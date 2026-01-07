@@ -10,6 +10,10 @@ perf record -F 4000 ./your_program
 
 # Annotate source
 perf-line -p perf.data -s /path/to/source
+
+# Example run:
+perf-line -p tests/fixtures/sample_project/perf.data --list
+perf-line -p tests/fixtures/sample_project/perf.data -s tests/fixtures/sample_project -F main.rs -F lib.rs
 ```
 
 ## Example Output
