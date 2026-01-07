@@ -1,0 +1,1612 @@
+ ffffffffaf8c61df [unknown]
+ ffffffffb057fb81 [unknown]
+ ffffffffb05a5147 [unknown]
+     7558c1af7330 dl_main
+  rtld.c:1170
+ ffffffffb05a0b0e [unknown]
+ ffffffffaf869f2e [unknown]
+ ffffffffb080128c [unknown]
+ ffffffffaf812e1a [unknown]
+ ffffffffafb5f07b [unknown]
+     64b7d745e3cb <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745d18c <u64 as core::iter::range::Step>::forward_unchecked
+  ub_checks.rs:77
+     64b7d745e3fd main::main
+  main.rs:6
+     64b7d745e639 main::expensive_add
+  main.rs:22
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745e424 main::main
+  main.rs:7
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e390 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:766
+     64b7d745e424 main::main
+  main.rs:7
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  main.dc1f31da4ed3d656-cgu.0:0
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745e39a <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745e376 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e390 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:766
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745e415 main::main
+  main.rs:6
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745d16d <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:204
+     64b7d745e3fd main::main
+  main.rs:6
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745d16d <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:204
+     64b7d745d16d <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:204
+     64b7d745d2d4 core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:74
+     64b7d745e3fd main::main
+  main.rs:6
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745d2d4 core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:74
+     64b7d745d2c8 core::num::<impl u64>::unchecked_add::precondition_check
+  uint_macros.rs:2419
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745e5fd main::main
+  main.rs:6
+     64b7d745d16d <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:204
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745e390 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:766
+     64b7d745e3fd main::main
+  main.rs:6
+     64b7d745e3fd main::main
+  main.rs:6
+     64b7d745d16d <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:204
+     64b7d745d16d <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:204
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745e3fd main::main
+  main.rs:6
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e390 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:766
+     64b7d745e436 main::main
+  main.rs:7
+     64b7d745e5fd main::main
+  main.rs:6
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745e639 main::expensive_add
+  main.rs:22
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745d2c8 core::num::<impl u64>::unchecked_add::precondition_check
+  uint_macros.rs:2419
+     64b7d745d16d <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:204
+     64b7d745e623 main::expensive_add
+  uint_macros.rs:2152
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745e3fd main::main
+  main.rs:6
+     64b7d745e376 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745e623 main::expensive_add
+  uint_macros.rs:2152
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745e424 main::main
+  main.rs:7
+     64b7d745e415 main::main
+  main.rs:6
+     64b7d745e3cb <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745d18c <u64 as core::iter::range::Step>::forward_unchecked
+  ub_checks.rs:77
+     64b7d745d2d4 core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:74
+     64b7d745d16d <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:204
+     64b7d745e390 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:766
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745e376 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745e424 main::main
+  main.rs:7
+     64b7d745d2d4 core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:74
+     64b7d745e436 main::main
+  main.rs:7
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745d18c <u64 as core::iter::range::Step>::forward_unchecked
+  ub_checks.rs:77
+     64b7d745e376 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e39a <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745d18c <u64 as core::iter::range::Step>::forward_unchecked
+  ub_checks.rs:77
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e623 main::expensive_add
+  uint_macros.rs:2152
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745d18c <u64 as core::iter::range::Step>::forward_unchecked
+  ub_checks.rs:77
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745e3cb <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745d16d <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:204
+     64b7d745e39a <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745e39a <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745e3fd main::main
+  main.rs:6
+     64b7d745e390 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:766
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745d18c <u64 as core::iter::range::Step>::forward_unchecked
+  ub_checks.rs:77
+     64b7d745e3fd main::main
+  main.rs:6
+     64b7d745e3fd main::main
+  main.rs:6
+     64b7d745e424 main::main
+  main.rs:7
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745e436 main::main
+  main.rs:7
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e390 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:766
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e3fd main::main
+  main.rs:6
+     64b7d745e3fd main::main
+  main.rs:6
+     64b7d745d18c <u64 as core::iter::range::Step>::forward_unchecked
+  ub_checks.rs:77
+     64b7d745e39a <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e376 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745d2c8 core::num::<impl u64>::unchecked_add::precondition_check
+  uint_macros.rs:2419
+     64b7d745e5fd main::main
+  main.rs:6
+     64b7d745d2d4 core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:74
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745d2d0 core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:74
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745d16d <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:204
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745d16d <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:204
+     64b7d745d18c <u64 as core::iter::range::Step>::forward_unchecked
+  ub_checks.rs:77
+     64b7d745d2c8 core::num::<impl u64>::unchecked_add::precondition_check
+  uint_macros.rs:2419
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745d16d <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:204
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745e424 main::main
+  main.rs:7
+     64b7d745e424 main::main
+  main.rs:7
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745e436 main::main
+  main.rs:7
+     64b7d745d2d4 core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:74
+     64b7d745d18c <u64 as core::iter::range::Step>::forward_unchecked
+  ub_checks.rs:77
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745e436 main::main
+  main.rs:7
+     64b7d745e639 main::expensive_add
+  main.rs:22
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745e390 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:766
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745d2c8 core::num::<impl u64>::unchecked_add::precondition_check
+  uint_macros.rs:2419
+     64b7d745e436 main::main
+  main.rs:7
+     64b7d745e623 main::expensive_add
+  uint_macros.rs:2152
+     64b7d745d2c8 core::num::<impl u64>::unchecked_add::precondition_check
+  uint_macros.rs:2419
+     64b7d745d2d4 core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:74
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745e3fd main::main
+  main.rs:6
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745d18c <u64 as core::iter::range::Step>::forward_unchecked
+  ub_checks.rs:77
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745e424 main::main
+  main.rs:7
+     64b7d745e390 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:766
+     64b7d745d16d <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:204
+     64b7d745e639 main::expensive_add
+  main.rs:22
+     64b7d745e5fd main::main
+  main.rs:6
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e376 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745d2c8 core::num::<impl u64>::unchecked_add::precondition_check
+  uint_macros.rs:2419
+     64b7d745e3fd main::main
+  main.rs:6
+     64b7d745e39a <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745e424 main::main
+  main.rs:7
+     64b7d745d2c8 core::num::<impl u64>::unchecked_add::precondition_check
+  uint_macros.rs:2419
+     64b7d745d16d <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:204
+     64b7d745d18c <u64 as core::iter::range::Step>::forward_unchecked
+  ub_checks.rs:77
+     64b7d745d2d4 core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:74
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745e3cb <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e39a <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e38b <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:766
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745e376 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e390 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:766
+     64b7d745e376 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745e639 main::expensive_add
+  main.rs:22
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745e39a <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e623 main::expensive_add
+  uint_macros.rs:2152
+     64b7d745e390 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:766
+     64b7d745e623 main::expensive_add
+  uint_macros.rs:2152
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745e376 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e3cb <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745e5fd main::main
+  main.rs:6
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745d16d <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:204
+     64b7d745e436 main::main
+  main.rs:7
+     64b7d745e3fd main::main
+  main.rs:6
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745e39a <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745e5fd main::main
+  main.rs:6
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e415 main::main
+  main.rs:6
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745d16d <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:204
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745e639 main::expensive_add
+  main.rs:22
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e3fd main::main
+  main.rs:6
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745e376 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745d16d <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:204
+     64b7d745e436 main::main
+  main.rs:7
+     64b7d745e623 main::expensive_add
+  uint_macros.rs:2152
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745d2d4 core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:74
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745e415 main::main
+  main.rs:6
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745e424 main::main
+  main.rs:7
+     64b7d745e3fd main::main
+  main.rs:6
+     64b7d745e62c main::expensive_add
+  uint_macros.rs:2152
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745e424 main::main
+  main.rs:7
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745d18c <u64 as core::iter::range::Step>::forward_unchecked
+  ub_checks.rs:77
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745d18c <u64 as core::iter::range::Step>::forward_unchecked
+  ub_checks.rs:77
+     64b7d745e5fd main::main
+  main.rs:6
+     64b7d745e3fd main::main
+  main.rs:6
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745d18c <u64 as core::iter::range::Step>::forward_unchecked
+  ub_checks.rs:77
+     64b7d745e639 main::expensive_add
+  main.rs:22
+     64b7d745e436 main::main
+  main.rs:7
+     64b7d745d2c8 core::num::<impl u64>::unchecked_add::precondition_check
+  uint_macros.rs:2419
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745e623 main::expensive_add
+  uint_macros.rs:2152
+     64b7d745e639 main::expensive_add
+  main.rs:22
+     64b7d745d18c <u64 as core::iter::range::Step>::forward_unchecked
+  ub_checks.rs:77
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745d2c8 core::num::<impl u64>::unchecked_add::precondition_check
+  uint_macros.rs:2419
+     64b7d745e39a <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e639 main::expensive_add
+  main.rs:22
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745e390 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:766
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e436 main::main
+  main.rs:7
+     64b7d745e424 main::main
+  main.rs:7
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745e3cb <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745d16d <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:204
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745d2d4 core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:74
+     64b7d745e415 main::main
+  main.rs:6
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745e436 main::main
+  main.rs:7
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745e39a <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745d2c8 core::num::<impl u64>::unchecked_add::precondition_check
+  uint_macros.rs:2419
+     64b7d745e390 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:766
+     64b7d745d18c <u64 as core::iter::range::Step>::forward_unchecked
+  ub_checks.rs:77
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745e376 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e415 main::main
+  main.rs:6
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745d2d4 core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:74
+     64b7d745e623 main::expensive_add
+  uint_macros.rs:2152
+     64b7d745e376 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745d2d4 core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:74
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745e3fd main::main
+  main.rs:6
+     64b7d745e424 main::main
+  main.rs:7
+     64b7d745e39a <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e39a <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e436 main::main
+  main.rs:7
+     64b7d745e415 main::main
+  main.rs:6
+     64b7d745d18c <u64 as core::iter::range::Step>::forward_unchecked
+  ub_checks.rs:77
+     64b7d745e424 main::main
+  main.rs:7
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745e436 main::main
+  main.rs:7
+     64b7d745e623 main::expensive_add
+  uint_macros.rs:2152
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745e424 main::main
+  main.rs:7
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745e3cb <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745d16d <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:204
+     64b7d745e39a <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745d2d4 core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:74
+     64b7d745d2c8 core::num::<impl u64>::unchecked_add::precondition_check
+  uint_macros.rs:2419
+     64b7d745e623 main::expensive_add
+  uint_macros.rs:2152
+     64b7d745e639 main::expensive_add
+  main.rs:22
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745d16d <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:204
+     64b7d745d2d4 core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:74
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745e424 main::main
+  main.rs:7
+     64b7d745e639 main::expensive_add
+  main.rs:22
+     64b7d745d2d4 core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:74
+     64b7d745e623 main::expensive_add
+  uint_macros.rs:2152
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745e639 main::expensive_add
+  main.rs:22
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e3fd main::main
+  main.rs:6
+     64b7d745e424 main::main
+  main.rs:7
+     64b7d745e3fd main::main
+  main.rs:6
+     64b7d745e39a <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e415 main::main
+  main.rs:6
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745e5fd main::main
+  main.rs:6
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745e436 main::main
+  main.rs:7
+     64b7d745d18c <u64 as core::iter::range::Step>::forward_unchecked
+  ub_checks.rs:77
+     64b7d745e39a <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745e639 main::expensive_add
+  main.rs:22
+     64b7d745d2d4 core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:74
+     64b7d745e3fd main::main
+  main.rs:6
+     64b7d745e39a <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745d18c <u64 as core::iter::range::Step>::forward_unchecked
+  ub_checks.rs:77
+     64b7d745e623 main::expensive_add
+  uint_macros.rs:2152
+     64b7d745e415 main::main
+  main.rs:6
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745e376 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e3cb <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745e623 main::expensive_add
+  uint_macros.rs:2152
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745dae0 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:849
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745e390 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:766
+     64b7d745d2d4 core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:74
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745e424 main::main
+  main.rs:7
+     64b7d745d16d <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:204
+     64b7d745d2d4 core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:74
+     64b7d745e3cb <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745e424 main::main
+  main.rs:7
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745e5fd main::main
+  main.rs:6
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745e415 main::main
+  main.rs:6
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745e376 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e639 main::expensive_add
+  main.rs:22
+     64b7d745e424 main::main
+  main.rs:7
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745e376 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745e390 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:766
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745d16d <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:204
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745d2d4 core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:74
+     64b7d745e639 main::expensive_add
+  main.rs:22
+     64b7d745e39a <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745d2d4 core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:74
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745e436 main::main
+  main.rs:7
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745e639 main::expensive_add
+  main.rs:22
+     64b7d745e3fd main::main
+  main.rs:6
+     64b7d745e376 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e39a <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745d16d <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:204
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745e376 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745d2c8 core::num::<impl u64>::unchecked_add::precondition_check
+  uint_macros.rs:2419
+     64b7d745d2d4 core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:74
+     64b7d745e639 main::expensive_add
+  main.rs:22
+     64b7d745e3fd main::main
+  main.rs:6
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745e415 main::main
+  main.rs:6
+     64b7d745e376 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e639 main::expensive_add
+  main.rs:22
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745e3fd main::main
+  main.rs:6
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745e5fd main::main
+  main.rs:6
+     64b7d745d18c <u64 as core::iter::range::Step>::forward_unchecked
+  ub_checks.rs:77
+     64b7d745d16d <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:204
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e39a <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e415 main::main
+  main.rs:6
+     64b7d745e424 main::main
+  main.rs:7
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745e39a <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745d2d4 core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:74
+     64b7d745e390 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:766
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745e376 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745e623 main::expensive_add
+  uint_macros.rs:2152
+     64b7d745e390 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:766
+     64b7d745e436 main::main
+  main.rs:7
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745e390 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:766
+     64b7d745e390 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:766
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e376 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745d2c8 core::num::<impl u64>::unchecked_add::precondition_check
+  uint_macros.rs:2419
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745e5fd main::main
+  main.rs:6
+     64b7d745d2c8 core::num::<impl u64>::unchecked_add::precondition_check
+  uint_macros.rs:2419
+     64b7d745e424 main::main
+  main.rs:7
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745e5fd main::main
+  main.rs:6
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e415 main::main
+  main.rs:6
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745e436 main::main
+  main.rs:7
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745e39a <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e376 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e3fd main::main
+  main.rs:6
+     64b7d745d16d <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:204
+     64b7d745e376 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745d2c8 core::num::<impl u64>::unchecked_add::precondition_check
+  uint_macros.rs:2419
+     64b7d745e390 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:766
+     64b7d745d2d4 core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:74
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745e3fd main::main
+  main.rs:6
+     64b7d745e639 main::expensive_add
+  main.rs:22
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e424 main::main
+  main.rs:7
+     64b7d745d18c <u64 as core::iter::range::Step>::forward_unchecked
+  ub_checks.rs:77
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745e436 main::main
+  main.rs:7
+     64b7d745e390 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:766
+     64b7d745e376 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745e376 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745e436 main::main
+  main.rs:7
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745d2c8 core::num::<impl u64>::unchecked_add::precondition_check
+  uint_macros.rs:2419
+     64b7d745e3cb <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745e639 main::expensive_add
+  main.rs:22
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745e639 main::expensive_add
+  main.rs:22
+     64b7d745e623 main::expensive_add
+  uint_macros.rs:2152
+     64b7d745d2c8 core::num::<impl u64>::unchecked_add::precondition_check
+  uint_macros.rs:2419
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745d2d4 core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:74
+     64b7d745e623 main::expensive_add
+  uint_macros.rs:2152
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745d2d4 core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:74
+     64b7d745e39a <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745e390 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:766
+     64b7d745e39a <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e436 main::main
+  main.rs:7
+     64b7d745e639 main::expensive_add
+  main.rs:22
+     64b7d745e623 main::expensive_add
+  uint_macros.rs:2152
+     64b7d745d2d4 core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:74
+     64b7d745d2c8 core::num::<impl u64>::unchecked_add::precondition_check
+  uint_macros.rs:2419
+     64b7d745d16d <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:204
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745d16d <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:204
+     64b7d745e376 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745e376 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745e3cb <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e639 main::expensive_add
+  main.rs:22
+     64b7d745d2d4 core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:74
+     64b7d745d2d4 core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:74
+     64b7d745d2d4 core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:74
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745e415 main::main
+  main.rs:6
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745e390 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:766
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745d18c <u64 as core::iter::range::Step>::forward_unchecked
+  ub_checks.rs:77
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745e390 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:766
+     64b7d745e424 main::main
+  main.rs:7
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745d18c <u64 as core::iter::range::Step>::forward_unchecked
+  ub_checks.rs:77
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745e390 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:766
+     64b7d745e424 main::main
+  main.rs:7
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745d18c <u64 as core::iter::range::Step>::forward_unchecked
+  ub_checks.rs:77
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745d18c <u64 as core::iter::range::Step>::forward_unchecked
+  ub_checks.rs:77
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745e35e <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e376 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e39a <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e415 main::main
+  main.rs:6
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745d16d <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:204
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745e3fd main::main
+  main.rs:6
+     64b7d745e390 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:766
+     64b7d745e390 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:766
+     64b7d745e623 main::expensive_add
+  uint_macros.rs:2152
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e390 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:766
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745d16d <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:204
+     64b7d745e424 main::main
+  main.rs:7
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745d16d <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:204
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745e436 main::main
+  main.rs:7
+     64b7d745e639 main::expensive_add
+  main.rs:22
+     64b7d745dae5 core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:850
+     64b7d745e623 main::expensive_add
+  uint_macros.rs:2152
+     64b7d745e376 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:765
+     64b7d745e424 main::main
+  main.rs:7
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745d18c <u64 as core::iter::range::Step>::forward_unchecked
+  ub_checks.rs:77
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745d2c8 core::num::<impl u64>::unchecked_add::precondition_check
+  uint_macros.rs:2419
+     64b7d745e415 main::main
+  main.rs:6
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745e3c2 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:773
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745e3fd main::main
+  main.rs:6
+     64b7d745d18c <u64 as core::iter::range::Step>::forward_unchecked
+  ub_checks.rs:77
+     64b7d745d2c8 core::num::<impl u64>::unchecked_add::precondition_check
+  uint_macros.rs:2419
+     64b7d745e623 main::expensive_add
+  uint_macros.rs:2152
+     64b7d745e390 <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:766
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745e424 main::main
+  main.rs:7
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745daeb core::iter::range::<impl core::iter::traits::iterator::Iterator for core::ops::range::Range<A>>::next
+  range.rs:851
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745e43c main::main
+  main.rs:7
+     64b7d745d16d <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:204
+     64b7d745d18c <u64 as core::iter::range::Step>::forward_unchecked
+  ub_checks.rs:77
+     64b7d745e424 main::main
+  main.rs:7
+     64b7d745d2ae core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:67
+     64b7d745e639 main::expensive_add
+  main.rs:22
+     64b7d745d1a1 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:207
+     64b7d745e639 main::expensive_add
+  main.rs:22
+     64b7d745d2c8 core::num::<impl u64>::unchecked_add::precondition_check
+  uint_macros.rs:2419
+     64b7d745e3ac <core::ops::range::Range<T> as core::iter::range::RangeIteratorImpl>::spec_next
+  range.rs:768
+     64b7d745d2d4 core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:74
+     64b7d745d181 <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:0
+     64b7d745e623 main::expensive_add
+  uint_macros.rs:2152
+     64b7d745e639 main::expensive_add
+  main.rs:22
+     7558c18a3e93 _int_malloc
+  malloc.c:3994
+     64b7d749b674 core::fmt::Formatter::pad_integral
+  mod.rs:1657
+     64b7d7499742 alloc::raw_vec::finish_grow
+  non_null.rs:263
+     7558c18a26ad _int_free
+  malloc.c:4421
+ ffffffffb061e5de [unknown]
+ ffffffffaf8c965b [unknown]
+ ffffffffaf8c965b [unknown]
+     64b7d749a0ea <alloc::string::String as core::fmt::Write>::write_char
+  string.rs:3287
+     64b7d745ddaa alloc::fmt::format::_$u7b$$u7b$closure$u7d$$u7d$::h3e0a088e39df5ccd
+  fmt.rs:654
+     7558c18a4ab6 _int_realloc
+  malloc.c:4818
+     7558c18a5101 malloc
+  malloc.c:3319
+     64b7d749b6a3 core::fmt::Formatter::pad_integral
+  result.rs:2071
+     64b7d7499fb1 <alloc::string::String as core::fmt::Write>::write_str
+  string.rs:3281
+     64b7d7499f7e <alloc::string::String as core::fmt::Write>::write_str
+  string.rs:3278
+     64b7d749e814 core::fmt::num::imp::<impl core::fmt::Display for usize>::fmt
+  num.rs:294
+     64b7d745d16d <u64 as core::iter::range::Step>::forward_unchecked
+  range.rs:204
+     64b7d745d1fa core::fmt::rt::<impl core::fmt::Arguments>::new_v1_formatted
+  rt.rs:237
+     64b7d749b0f5 core::fmt::write
+  mod.rs:1481
+     64b7d745d18c <u64 as core::iter::range::Step>::forward_unchecked
+  ub_checks.rs:77
+     7558c18a50ea malloc
+  malloc.c:3309
+     64b7d749b694 core::fmt::Formatter::pad_integral
+  range.rs:765
+     7558c18a48b0 _int_malloc
+  malloc.c:4382
+     64b7d749b2d2 core::fmt::Formatter::pad_integral
+  mod.rs:1625
+ ffffffffaf643f9f [unknown]
+     7558c18a3e9a _int_malloc
+  malloc.c:3994
+     7558c18a50af malloc
+  malloc.c:3294
+     64b7d749b2ab core::fmt::Formatter::pad_integral
+  mod.rs:1622
+     64b7d749b2d2 core::fmt::Formatter::pad_integral
+  mod.rs:1625
+     7558c18a5992 realloc
+  malloc.c:3515
+     64b7d749a019 <alloc::string::String as core::fmt::Write>::write_char
+  mod.rs:512
+     64b7d7499fbb <alloc::string::String as core::fmt::Write>::write_str
+  mod.rs:563
+     64b7d7499f76 <alloc::string::String as core::fmt::Write>::write_str
+  string.rs:3278
+     64b7d749b69e core::fmt::Formatter::pad_integral
+  mod.rs:1759
+     7558c18a48b0 _int_malloc
+  malloc.c:4382
+     7558c18a489f _int_malloc
+  malloc.c:4380
+     64b7d749e793 core::fmt::num::imp::<impl core::fmt::Display for usize>::fmt
+  num.rs:221
+     64b7d7499b05 alloc::fmt::format::format_inner
+  mod.rs:480
+     64b7d749b6b5 core::fmt::Formatter::pad_integral
+  mod.rs:1659
+     7558c18a48b0 _int_malloc
+  malloc.c:4382
+     7558c18a57c5 realloc
+  arena.c:162
+     64b7d745e6a5 main::format_number
+  main.rs:26
+     7558c18a3e93 _int_malloc
+  malloc.c:3994
+     7558c18a57c5 realloc
+  arena.c:162
+     7558c19a084b __memmove_avx_unaligned_erms
+  memmove-vec-unaligned-erms.S:315
+     64b7d749a0eb <alloc::string::String as core::fmt::Write>::write_char
+  string.rs:3287
+     64b7d745d2d4 core::num::<impl u64>::unchecked_add::precondition_check
+  ub_checks.rs:74
+     64b7d7480126 _RNvCsj4CZ6flxxfE_7___rustc13___rdl_realloc
+  sample_binary[39126]
+     7558c18a51aa malloc
+  malloc.c:3347
+ ffffffffb080128c [unknown]
+     64b7d745d2c8 core::num::<impl u64>::unchecked_add::precondition_check
+  uint_macros.rs:2419
+ ffffffffb061e5de [unknown]
+     64b7d745dfcd alloc::vec::Vec<T,A>::push_mut
+  mod.rs:1939
+ ffffffffaf854318 [unknown]
+ ffffffffaf7d1bf1 [unknown]
+     64b7d7499ae7 alloc::fmt::format::format_inner
+  mod.rs:467
+ ffffffffb05a4bf7 [unknown]
+     64b7d745db97 core::option::Option<T>::map_or_else
+  option.rs:1273
+     64b7d7499692 alloc::raw_vec::RawVecInner<A>::reserve::do_reserve_and_handle
+  mod.rs:444
+ ffffffffaf8b147e [unknown]
+     64b7d745dce6 alloc::fmt::format
+  mod.rs:705
+     64b7d7499692 alloc::raw_vec::RawVecInner<A>::reserve::do_reserve_and_handle
+  mod.rs:444
+     7558c19a087d __memmove_avx_unaligned_erms
+  memmove-vec-unaligned-erms.S:367
+     64b7d749b618 core::fmt::Formatter::pad_integral
+  mod.rs:1652
+     64b7d745e651 main::format_number
+  main.rs:25
+ ffffffffaf8c6226 [unknown]
+     7558c18a3e80 _int_malloc
+  malloc.c:4061
+     7558c18a3d86 _int_malloc
+  malloc.c:3845
+     64b7d745d29a core::fmt::rt::Argument::new_display
+  rt.rs:112
+     64b7d749b2e0 core::fmt::Formatter::pad_integral
+  mod.rs:1630
+     64b7d745e6a5 main::format_number
+  main.rs:26
+     7558c18a4cbe _int_realloc
+  malloc.c:4859
+     64b7d745dce6 alloc::fmt::format
+  mod.rs:705
+     64b7d745ddb9 alloc::fmt::format::_$u7b$$u7b$closure$u7d$$u7d$::h3e0a088e39df5ccd
+  fmt.rs:654
+     64b7d749b69e core::fmt::Formatter::pad_integral
+  mod.rs:1759
+     7558c18a4c90 _int_realloc
+  malloc.c:4858
+     7558c19a086e __memmove_avx_unaligned_erms
+  memmove-vec-unaligned-erms.S:327
+     64b7d749ece0 memcpy@plt
+  sample_binary[57ce0]
+     64b7d749e7ac core::fmt::num::imp::<impl core::fmt::Display for usize>::fmt
+  ??:0
+     64b7d749b2d2 core::fmt::Formatter::pad_integral
+  mod.rs:1625
+     64b7d74800c2 _RNvCsj4CZ6flxxfE_7___rustc11___rdl_alloc
+  sample_binary[390c2]
+     64b7d7499f7e <alloc::string::String as core::fmt::Write>::write_str
+  string.rs:3278
+     64b7d7499a16 alloc::fmt::format::format_inner
+  fmt.rs:645
+     7558c18a579d realloc
+  malloc.c:3431
+     7558c18a4282 _int_malloc
+  malloc.c:4265
+     64b7d7499af7 alloc::fmt::format::format_inner
+  alloc.rs:94
+     64b7d7499b2f alloc::fmt::format::format_inner
+  mod.rs:233
+ ffffffffaff50c9b [unknown]
+     64b7d745dd9c alloc::fmt::format::_$u7b$$u7b$closure$u7d$$u7d$::h3e0a088e39df5ccd
+  fmt.rs:654
+     64b7d7499b05 alloc::fmt::format::format_inner
+  mod.rs:480
+ ffffffffaf85431b [unknown]
+     64b7d7499a2c alloc::fmt::format::format_inner
+  mod.rs:638
+     64b7d745dafe core::option::Option<T>::map_or_else
+  option.rs:1264
+ ffffffffaf858ba7 [unknown]
+     64b7d745dce6 alloc::fmt::format
+  mod.rs:705
+ ffffffffaf5d74d5 [unknown]
+ ffffffffaf8c9639 [unknown]
+     7558c18a4cca _int_realloc
+  malloc.c:4862
+ ffffffffaf854318 [unknown]
+     64b7d749b666 core::fmt::Formatter::pad_integral
+  mod.rs:1657
+     64b7d749b69e core::fmt::Formatter::pad_integral
+  mod.rs:1759
+     64b7d749b2d2 core::fmt::Formatter::pad_integral
+  mod.rs:1625
+     64b7d745dce6 alloc::fmt::format
+  mod.rs:705
+     7558c19a08a1 __memmove_avx_unaligned_erms
+  memmove-vec-unaligned-erms.S:387
+     64b7d749b08d core::fmt::write
+  mod.rs:1450
+     64b7d7499af7 alloc::fmt::format::format_inner
+  alloc.rs:94
+     7558c18a3df3 _int_malloc
+  malloc.c:4399
+     64b7d749b69e core::fmt::Formatter::pad_integral
+  mod.rs:1759
+     64b7d7499b2f alloc::fmt::format::format_inner
+  mod.rs:233
+     64b7d749a019 <alloc::string::String as core::fmt::Write>::write_char
+  mod.rs:512
+     64b7d749e814 core::fmt::num::imp::<impl core::fmt::Display for usize>::fmt
+  num.rs:294
+     7558c18a4c90 _int_realloc
+  malloc.c:4858
+ ffffffffaf82ac46 [unknown]
+     7558c18a48b0 _int_malloc
+  malloc.c:4382
+     7558c18a2806 _int_free
+  malloc.c:4702
+     7558c18a53ee cfree@GLIBC_2.2.5
+  malloc.c:3366
+     64b7d745d8de core::ptr::drop_in_place<alloc::vec::Vec<u8>>
+  mod.rs:804
+     7558c18a2797 _int_free
+  malloc.c:4532
+     64b7d745d960 core::ptr::drop_in_place<[alloc::string::String]>
+  mod.rs:804
+     64b7d7490f12 alloc::raw_vec::RawVecInner<A>::deallocate
+  ??:0
+     64b7d7490f28 alloc::raw_vec::RawVecInner<A>::deallocate
+  ??:0
+     7558c18a2806 _int_free
+  malloc.c:4702
+     7558c18a27c3 _int_free
+  malloc.c:4540
+     7558c18a275d _int_free
+  malloc.c:4504
+ ffffffffaf5dd17e [unknown]
+     7558c1842d40 __GI___sigaltstack
+  syscall-template.S:120
+ ffffffffb062fec0 [unknown]
+ ffffffffaf85171c [unknown]
+ ffffffffaf923bdc [unknown]
